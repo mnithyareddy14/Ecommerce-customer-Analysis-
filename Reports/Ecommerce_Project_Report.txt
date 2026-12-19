@@ -1,0 +1,53 @@
+
+E-COMMERCE CUSTOMER BEHAVIOUR ANALYSIS
+======================================
+
+1. PROJECT OVERVIEW
+
+This project analyses e-commerce customer behaviour and business
+performance using Python and the Brazilian Olist dataset.
+
+2. PROJECT OBJECTIVES
+
+- Analyse sales and revenue trends.
+- Understand customer purchasing behaviour.
+- Identify high-performing product categories.
+- Evaluate seller performance.
+- Analyse payment preferences.
+- Measure customer satisfaction.
+- Evaluate delivery performance.
+- Segment customers using RFM analysis.
+
+3. TOOLS AND TECHNOLOGIES
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+4. DATA ANALYSIS
+
+The project includes:
+- Data cleaning and preprocessing.
+- Exploratory data analysis.
+- Sales and revenue analysis.
+- Customer segmentation.
+- Product and seller analysis.
+- Payment and review analysis.
+- Delivery performance analysis.
+
+5. BUSINESS RECOMMENDATIONS
+
+- Improve customer retention through loyalty programmes.
+- Promote high-performing product categories.
+- Improve delivery operations.
+- Investigate negative customer reviews.
+- Improve the checkout experience.
+
+6. CONCLUSION
+
+This project uses Python-based data analysis to identify
+business trends, understand customer behaviour and support
+data-driven business decisions.
