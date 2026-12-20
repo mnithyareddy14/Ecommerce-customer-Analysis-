@@ -43,3 +43,11 @@ Brazilian Olist E-Commerce Dataset.
 ## Conclusion
 This project demonstrates how Python can be used to
 transform raw e-commerce data into meaningful business insights.
+
+## Dataset Source
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist.
+
+**Dataset:** [Download from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset contains information about customers, orders, products, payments, reviews, sellers, and delivery performance.
