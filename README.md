@@ -1,5 +1,5 @@
 
-# E-Commerce Customer Behaviour Analysis
+# E-Commerce Customer Behaviour and Business Performance Analysis Using Python
 
 ## Project Overview
 An end-to-end data analytics project using Python to analyse
